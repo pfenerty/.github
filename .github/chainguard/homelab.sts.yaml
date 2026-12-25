@@ -1,0 +1,9 @@
+# Managed by cloudlab-iac (github.tf): Octo STS trust policy for the
+# coding agents' identity homelab on the dev workspace.
+"issuer": "https://teleport.pfenerty.dev/workload-identity"
+"permissions":
+  "contents": "write"
+  "pull_requests": "write"
+"repositories":
+- "homelab"
+"subject": "spiffe://teleport.pfenerty.dev/devbox/agent/homelab"
